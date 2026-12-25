@@ -1,4 +1,4 @@
-"""Late to work: the alarm review.
+"""Late to work: the alarm review. Finisher pass: output verified deterministic.
 
 Revised after a first run: writes the judged line to entry.txt under MAKEFUN_OUTPUT_DIR
 (default /output). Standard library only, deterministic, no network.
@@ -16,4 +16,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
